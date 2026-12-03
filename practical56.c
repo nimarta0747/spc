@@ -1,0 +1,21 @@
+#include <stdio.h>
+/* Include other headers as needed */
+int main()
+{
+int a,b;
+   scanf("%d %d",&a,&b);
+    int n;
+    n=a^b;
+    a=a^b;
+    b=a^b;
+    a=a^b;
+    if(n<0){
+        printf("Opposite Signs\n");
+    }
+    else{
+        printf("Same Signs\n");
+    }
+    printf("After Swap: a = %d, b = %d",a,b);
+    /* Enter your code here. Read input from STDIN. Print output to STDOUT */
+    return 0;
+}

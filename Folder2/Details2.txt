@@ -1,0 +1,7 @@
+Aim: Write a simple C program to print “Hello, C!” on the screen. Include comments, experiment with main() function and basic syntax. Compile and run the program.
+
+Background: main() is the starting point of a C program. A print statement displays text, while comments explain the program and are ignored during compilation.
+
+Procedure: Create a C source file. Add the required header and main() function, write a statement to display “Hello, C!”, and include a comment. Compile and run the program.
+
+Expected result: The program displays “Hello, C!” on the screen.

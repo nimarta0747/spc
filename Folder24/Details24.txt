@@ -1,0 +1,7 @@
+Aim: Create a program to Multiply Two Matrices Using Multi-Dimensional Arrays.
+
+Background: Matrix multiplication combines rows of the first matrix with columns of the second. The number of columns in the first matrix must equal the number of rows in the second.
+
+Procedure: Store the two matrices in two-dimensional arrays. For each result position, multiply matching row and column elements and add those products. Display the resulting matrix.
+
+Expected result: The program displays the product matrix for the two compatible input matrices.

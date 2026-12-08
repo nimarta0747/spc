@@ -1,0 +1,7 @@
+Aim: Install a C compiler (GCC/Code::Blocks), set up an IDE, compile and run the first “Hello, World!” program. Understand program structure, preprocessors, and compilation flow.
+
+Background: A C program contains instructions that a compiler translates into a form the computer can run. Header files provide declarations for library functions such as screen output.
+
+Procedure: Install a C compiler and IDE. Create a C project, enter a simple program that displays a greeting, compile it, fix any errors, and run it.
+
+Expected result: The program compiles and displays “Hello, World!” in the output window.

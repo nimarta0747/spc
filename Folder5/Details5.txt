@@ -1,0 +1,7 @@
+Aim: Declare variables of different types (int, float, char) and constants. Assign values and print them. Experiment with naming conventions and scope.
+
+Background: Variables store values that may change while a program runs. Constants represent values intended to stay fixed. Each variable has a data type that determines what kind of value it can store.
+
+Procedure: Declare an integer, a floating-point variable, a character variable, and a constant. Assign appropriate values and display them. Use clear variable names and observe where the variables are accessible.
+
+Expected result: The program displays the stored values. The constant retains its assigned value, and each variable stores a value of its declared type.

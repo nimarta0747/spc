@@ -1,0 +1,7 @@
+Aim: Experiment with auto, static, register, and extern variables.
+
+Background: Storage classes describe the scope, lifetime, and storage of variables. A static variable retains its value between function calls; an external variable can refer to a global variable declared elsewhere.
+
+Procedure: Declare and display variables using the required storage classes. Call a function with a static variable more than once to observe that it retains its value. Observe how the other variables are declared and accessed.
+
+Expected result: The program displays each variable’s value and demonstrates that the static variable keeps its value across function calls.

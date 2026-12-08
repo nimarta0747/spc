@@ -1,0 +1,7 @@
+Aim: Write the program to print the multiplication-table pattern shown in the practical sheet.
+
+Background: A multiplication table can be created with nested loops. The row number and column number can be multiplied to produce each value.
+
+Procedure: Use an outer loop for rows 1 to 6 and an inner loop for columns 1 to 6. Display the product for each row-column pair, keeping the values aligned.
+
+Expected result: The program displays a 6-by-6 multiplication table, with each row showing the multiples of its row number.

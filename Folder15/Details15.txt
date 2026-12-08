@@ -1,0 +1,7 @@
+Aim: Write the following programs using switch-case statement: (i) To check that an input alphabet is vowel or consonant (ii) To check whether a number is positive, negative or zero.
+
+Background: A switch-case statement can select an action based on a value. Each case handles a particular value or group of values; a default case handles other values.
+
+Procedure: Read an alphabet and use cases for the vowels, with a default case for a consonant. Then read a number and classify it as positive, negative, or zero using a switch statement and a sign comparison.
+
+Expected result: The program identifies the alphabet as a vowel or consonant and classifies the number as positive, negative, or zero.

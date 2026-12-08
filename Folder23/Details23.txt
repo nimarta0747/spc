@@ -1,0 +1,7 @@
+Aim: Practice, while an array of integers is given, find all duplicates in the array.
+
+Background: A duplicate is a value that appears more than once in an array. Comparing each element with the others can identify repeated values.
+
+Procedure: Store or enter a list of integers. Compare each value with the remaining values in the array. Display each value that occurs more than once without printing the same duplicate repeatedly.
+
+Expected result: The program displays the duplicate values found in the array.

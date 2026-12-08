@@ -1,0 +1,7 @@
+Aim: Create a program to count the digits in a number and then print the reverse of the number also.
+
+Background: The remainder operator can retrieve the last digit of an integer. Integer division by 10 removes that last digit, which can be repeated to process the whole number.
+
+Procedure: Enter a positive number. Repeatedly take its last digit and add it to the reversed value, then remove the last digit. Count how many times this process runs and display the count and reversed number.
+
+Expected result: The program displays the number of digits and the reversed value.

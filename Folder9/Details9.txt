@@ -1,0 +1,7 @@
+Aim: Write a program to evaluate each of the following equations: (i) V = u + at. (ii) S = ut + 1/2at² (iii) T = 2*a + √b + 9c (iv) H = √(b² + p²).
+
+Background: Mathematical expressions in C use arithmetic operators and parentheses. The square-root function is provided by the math library. Floating-point variables are useful when results may contain decimal values.
+
+Procedure: Choose values for the variables in the equations. Evaluate each equation using the correct order of operations. Use the square-root function for the expressions that require it, then display each result.
+
+Expected result: The program displays a value for V, S, T, and H using the chosen inputs.

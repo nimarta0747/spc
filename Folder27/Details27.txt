@@ -1,0 +1,7 @@
+Aim: Create a program to add two distances in inch & feet using the concept of structures.
+
+Background: A structure can group the feet and inches for one distance. When adding distances, inches must be converted where necessary because 12 inches make 1 foot.
+
+Procedure: Store two distances in structures. Add their feet and inches separately. If the inches total is 12 or more, convert each group of 12 inches into 1 foot. Display the normalized result.
+
+Expected result: The program displays the sum of the two distances in feet and inches.

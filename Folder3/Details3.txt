@@ -1,0 +1,7 @@
+Aim: Write a program using macros and preprocessor directives. Use #define to create constants and include stdio.h. Demonstrate the effect of comments in your code.
+
+Background: Preprocessor directives are handled before compilation. A macro created with #define can represent a constant value. Comments help describe code but do not affect its execution.
+
+Procedure: Include the required header file. Define a constant using #define, use it in a calculation or printed message, and add comments to explain the statements. Compile and run the program.
+
+Expected result: The program uses the defined constant in its calculation or display, and comments do not change the result.

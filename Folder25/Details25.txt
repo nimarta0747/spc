@@ -1,0 +1,7 @@
+Aim: Use array concept to find transpose of a Matrix.
+
+Background: The transpose of a matrix is formed by turning its rows into columns. An element at row i, column j moves to row j, column i.
+
+Procedure: Store a matrix in a two-dimensional array. Display its rows and columns in reversed order to form the transpose.
+
+Expected result: The program displays the transposed matrix.

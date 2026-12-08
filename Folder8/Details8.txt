@@ -1,0 +1,7 @@
+Aim: Write a program using ternary operator to find the maximum of three numbers. Perform type casting between int, float, and char types.
+
+Background: The ternary operator selects one of two values based on a condition. Type casting converts a value from one data type to another.
+
+Procedure: Choose three numbers and compare them using the ternary operator to find the maximum. Convert sample values between the listed types and display the results.
+
+Expected result: The program displays the largest of the three numbers and the results of the type conversions.

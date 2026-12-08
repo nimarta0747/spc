@@ -1,0 +1,7 @@
+Aim: Create a program that calculates grades based on marks using if-else and else-if ladder. Implement a switch-case for displaying grade remarks.
+
+Background: Conditional statements let a program choose an action based on a condition. A switch statement selects a matching case from a set of values.
+
+Procedure: Enter or assign a mark value. Use an if-else ladder to assign a grade based on mark ranges. Use switch-case to display a remark for that grade.
+
+Expected result: The program displays the grade and its matching remark.

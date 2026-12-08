@@ -1,0 +1,7 @@
+Aim: Create a program using while loop to print the sum of first n natural numbers.
+
+Background: A while loop repeats instructions as long as its condition is true. A running total can keep track of the sum as each number is processed.
+
+Procedure: Ask for a positive integer n. Start a counter at 1 and a total at 0. Add each counter value to the total, increase the counter, and continue until it passes n. Display the total.
+
+Expected result: The program displays the sum of all natural numbers from 1 through the entered value.

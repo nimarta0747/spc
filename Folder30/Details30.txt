@@ -1,0 +1,7 @@
+Aim: Write a menu-driven program to show the use of in-built string functions like strlen, strcat, strcpy, strcmp, strrev etc.
+
+Background: The C string library provides functions for measuring, copying, joining, and comparing strings. Some functions, such as strrev, are compiler-specific and may not be available in every C environment.
+
+Procedure: Create a menu with an option for each string operation. Ask the user to select an option, perform the selected operation on example strings, and display the result. Check which functions are supported by the compiler being used.
+
+Expected result: The program performs the selected string operation and displays its result. The availability of strrev may depend on the compiler.

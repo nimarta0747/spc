@@ -1,0 +1,7 @@
+Aim: Implement in C to store the information of five employees using both concepts i.e. array of structure and array within structure.
+
+Background: An array of structures stores several employee records. An array within a structure can store several related values for each employee, such as salaries over multiple periods.
+
+Procedure: Define an employee structure with fields for employee details and a salary array. Create an array for five employees, enter or assign each employee’s information and salary values, then display the records.
+
+Expected result: The program displays the information stored for all five employees, including the values kept in each employee’s salary array.

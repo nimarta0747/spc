@@ -1,0 +1,7 @@
+Aim: Implement a program to generate the Fibonacci series.
+
+Background: In the Fibonacci series, each term after the first two is the sum of the previous two terms. A loop can generate the sequence by updating those two values each time.
+
+Procedure: Ask how many terms to display. Start with the first two Fibonacci values. Display the current value, calculate the next one, update the two values, and repeat until the requested number of terms is printed.
+
+Expected result: The program displays the requested number of terms in the Fibonacci series.

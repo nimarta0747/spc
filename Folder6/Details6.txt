@@ -1,0 +1,7 @@
+Aim: Write a program to demonstrate different data types and type modifiers. Print sizes using sizeof() and perform sample arithmetic operations.
+
+Background: C provides several data types and modifiers for storing different kinds or ranges of values. sizeof() reports the memory size of a type or variable; the result can depend on the system and compiler.
+
+Procedure: Declare variables with different data types and modifiers. Use sizeof() to display their sizes, then perform sample arithmetic operations and print the results.
+
+Expected result: The program displays the sizes of the selected variables and the results of the arithmetic operations.

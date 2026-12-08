@@ -1,0 +1,7 @@
+Aim: Write programs for: (a) printing first 10 Fibonacci numbers, (b) sum of even numbers till N, (c) use break/`continue`/`goto` in a loop.
+
+Background: Loops can generate sequences and totals. break exits a loop, continue skips to its next iteration, and goto transfers control to a labeled statement.
+
+Procedure: Generate and display the first ten Fibonacci numbers. Then find the sum of even numbers up to a chosen N. In a separate loop example, demonstrate how break, continue, and goto change the flow of execution.
+
+Expected result: The program displays the first ten Fibonacci numbers, the even-number sum up to N, and output that demonstrates the loop-control statements.

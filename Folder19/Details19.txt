@@ -1,0 +1,7 @@
+Aim: Write program to Display Prime Numbers Between Intervals Using Function.
+
+Background: A prime number is greater than 1 and has no divisors other than 1 and itself. A function can check whether one number is prime, while a loop checks every number in the interval.
+
+Procedure: Read the lower and upper limits. Create a function that checks whether a number is prime. Call the function for each number in the interval and display the numbers that pass the check.
+
+Expected result: The program displays all prime numbers between the entered limits.

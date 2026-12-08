@@ -1,0 +1,7 @@
+Aim: Write user-defined functions for (a) calculating factorial, (b) checking prime number, and (c) swapping two numbers.
+
+Background: A user-defined function groups instructions for a specific task. Functions can receive values through parameters and may return a result. Swapping values can be done by passing their addresses.
+
+Procedure: Create one function to calculate a factorial, another to determine whether a number is prime, and another to swap two numbers. Call each function and display its result.
+
+Expected result: The program displays a factorial, reports whether the selected number is prime, and displays the two values after swapping.

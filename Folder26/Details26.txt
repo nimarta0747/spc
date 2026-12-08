@@ -1,0 +1,7 @@
+Aim: Implement a structure for student details. Store multiple students in an array and display their information.
+
+Background: A structure groups related values of different types under one name. An array of structures can store records for several students.
+
+Procedure: Define a student structure with fields such as roll number, name, and marks. Create an array of student structures, enter or assign details for multiple students, then display each record.
+
+Expected result: The program displays the stored details for every student.

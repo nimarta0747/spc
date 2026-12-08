@@ -1,0 +1,7 @@
+Aim: Write a program to print the following patterns: (a) a left-aligned star triangle and (b) the star pattern shown in the practical sheet.
+
+Background: Nested loops are useful for patterns. An outer loop controls the rows, while inner loops control how many stars or spaces appear in each row.
+
+Procedure: Use one nested-loop pattern to print the left-aligned triangle, increasing the number of stars on each row. Use another set of loops to print the second pattern, adjusting spaces and stars according to the sheet.
+
+Expected result: Both star patterns appear with the requested number of rows and the arrangement shown in the practical sheet.

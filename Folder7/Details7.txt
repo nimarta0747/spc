@@ -1,0 +1,7 @@
+Aim: Implement a program to perform arithmetic, relational, logical, assignment, increment/decrement, and bitwise operations. Display results clearly.
+
+Background: Operators perform calculations or comparisons on values. Relational and logical operators produce true-or-false results, while bitwise operators work on the binary representation of integers.
+
+Procedure: Declare two integer variables. Apply examples of each required operator group, assign a changed value, increment or decrement a variable, and display the results with labels.
+
+Expected result: The output shows the results of the selected arithmetic, comparison, logical, assignment, increment/decrement, and bitwise operations.

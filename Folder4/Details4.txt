@@ -1,0 +1,7 @@
+Aim: Write a C program to take user input of name, age, and marks in three subjects. Print the details in a formatted way.
+
+Background: Input functions allow a program to receive values from the user. Variables store those values, and formatted output displays them clearly.
+
+Procedure: Declare variables for a name, age, and three marks. Ask the user to enter the values, read them, then display the information with labels.
+
+Expected result: The program accepts the student details and displays the name, age, and three marks in an organized format.

@@ -1,0 +1,7 @@
+Aim: Create a program to add two complex numbers using the concept of structures in C.
+
+Background: A complex number has a real part and an imaginary part. To add two complex numbers, add their real parts and their imaginary parts separately.
+
+Procedure: Define a structure containing real and imaginary fields. Store two complex numbers, add the matching parts, and display the resulting complex number.
+
+Expected result: The program displays the sum of the two complex numbers.

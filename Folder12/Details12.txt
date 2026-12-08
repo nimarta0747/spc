@@ -1,0 +1,7 @@
+Aim: Create a program to check a number is Armstrong or not using for loop.
+
+Background: An Armstrong number is equal to the sum of its digits, each raised to the power of the number of digits. For example, 153 is an Armstrong number because 1³ + 5³ + 3³ = 153.
+
+Procedure: Enter a non-negative number and count its digits. Separate the number into individual digits, raise each digit to the required power, and add the results. Compare the sum with the original number.
+
+Expected result: The program reports whether the entered number is an Armstrong number.
